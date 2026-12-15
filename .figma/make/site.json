@@ -1,0 +1,10 @@
+{
+  "description": "Explore a cinematic coffee shop experience, discover its drinks and atmosphere, and find the perfect spot for your next coffee.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
