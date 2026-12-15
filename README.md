@@ -1,47 +1,63 @@
 
 # ☕ Nocturne Coffee
 
-<p align="center">
-  <img src="public/screenshots/home.png" alt="Nocturne Coffee Homepage" width="100%">
-</p>
+<h1 align="center">🌙 Nocturne Coffee</h1>
 
-<h3 align="center">Where Every Cup Tells a Story. 🌙</h3>
+<h3 align="center">Where Every Cup Tells a Story.</h3>
 
 <p align="center">
-  A modern and elegant coffee shop website designed to create
-  a beautiful and engaging digital coffee experience.
+  A modern, elegant and visually appealing coffee shop website.
 </p>
 
 <p align="center">
   <a href="https://nocturne-coffee-shop.netlify.app/">
-    🌐 Live Demo
+    <img src="https://img.shields.io/badge/Live-Demo-brown?style=for-the-badge&logo=netlify" alt="Live Demo">
   </a>
-  |
   <a href="https://github.com/ayesha-maymuna33/nocturne-coffee">
-    💻 GitHub Repository
+    <img src="https://img.shields.io/badge/GitHub-Repository-black?style=for-the-badge&logo=github" alt="GitHub">
   </a>
 </p>
 
 ---
 
-## 📌 About The Project
+## 🌐 Live Website
 
-**Nocturne Coffee** is a modern coffee shop website developed to provide an elegant, visually appealing, and user-friendly digital experience.
+<p align="center">
+  <a href="https://nocturne-coffee-shop.netlify.app/">
+    <strong>☕ Visit Nocturne Coffee</strong>
+  </a>
+</p>
 
-The project focuses on clean UI design, attractive layouts, and smooth website navigation while showcasing a coffee shop's digital presence.
+**GitHub Repository:**  
+https://github.com/ayesha-maymuna33/nocturne-coffee
 
-This project represents my journey in frontend web development and my passion for building creative web experiences.
+---
+
+## 📖 About The Project
+
+**Nocturne Coffee** is a modern coffee shop website designed to provide an elegant and engaging digital experience.
+
+The project focuses on creating a beautiful user interface, clean layouts, and user-friendly navigation with a contemporary coffee shop aesthetic.
+
+It showcases different sections of a coffee shop website, including the homepage, menu, about, order, and location pages.
+
+This project was developed as part of my journey in frontend web development.
+
+---
 
 ## ✨ Features
 
-- 🎨 Modern and elegant user interface
-- 🏠 Attractive homepage
-- ☕ Coffee menu section
-- ℹ️ About section
-- 🛒 Order page
-- 📍 Location and map section
-- 📱 Responsive design (where implemented)
-- 🌙 Contemporary coffee shop aesthetic
+- 🏠 Attractive Home Page
+- ☕ Coffee Menu Page
+- ℹ️ About Page
+- 🛒 Order Page
+- 📍 Location / Map Page
+- 🎨 Modern and elegant UI design
+- 📱 Responsive layout (where implemented)
+- 🌙 Contemporary coffee shop theme
+- 🚀 Live website deployment
+
+---
 
 ## 📸 Screenshots
 
@@ -63,7 +79,7 @@ This project represents my journey in frontend web development and my passion fo
 
 ### 📍 Location / Map Page
 
-![Location Page](public/screenshots/map.png)
+![Location / Map Page](public/screenshots/map.png)
 
 ---
 
@@ -72,53 +88,78 @@ This project represents my journey in frontend web development and my passion fo
 | Technology | Purpose |
 |---|---|
 | React | Frontend development |
-| TypeScript | Type safety |
-| Tailwind CSS | Styling |
-| Vite | Build tool |
+| TypeScript | Type-safe development |
+| Tailwind CSS | Styling and layout |
+| Vite | Development and build tool |
 | HTML5 | Web structure |
-| CSS3 | Styling and layout |
+| CSS3 | Styling |
 
-## 🌐 Live Demo
+---
 
-Experience the website:
+## 📂 Project Structure
 
-**[☕ Nocturne Coffee – Visit Website](https://nocturne-coffee-shop.netlify.app/)**
+```text
+nocturne-coffee/
+│
+├── public/
+│   ├── images/
+│   ├── screenshots/
+│   │   ├── home.png
+│   │   ├── menu.png
+│   │   ├── about.png
+│   │   ├── order.png
+│   │   └── map.png
+│   └── favicon.png
+│
+├── src/
+│
+├── index.html
+├── package.json
+├── package-lock.json
+├── vite.config.ts
+├── tsconfig.json
+└── README.md
+```
 
-## 💻 Getting Started
+---
 
-Follow these instructions to run the project locally.
+## ⚙️ Installation & Setup
+
+Follow these steps to run the project locally.
 
 ### Prerequisites
+
+Make sure you have installed:
 
 - Node.js
 - npm
 - Git
 
-### 1. Clone the Repository
+### Step 1: Clone the Repository
 
 ```bash
 git clone https://github.com/ayesha-maymuna33/nocturne-coffee.git
 ```
 
-### 2. Navigate to the Project Folder
+### Step 2: Navigate to the Project Folder
 
 ```bash
 cd nocturne-coffee
 ```
 
-### 3. Install Dependencies
+### Step 3: Install Dependencies
 
 ```bash
 npm install
 ```
 
-### 4. Run the Development Server
+### Step 4: Start the Development Server
 
 ```bash
 npm run dev
 ```
 
-### 5. Build for Production
+### Step 5: Build for Production
 
 ```bash
 npm run build
@@ -129,18 +170,20 @@ npm run build
 ## 🎯 Project Objectives
 
 - Develop practical frontend development skills.
-- Learn and apply modern React concepts.
-- Improve UI design and styling skills.
-- Understand TypeScript integration.
-- Build and deploy a real-world website project.
+- Improve React and TypeScript knowledge.
+- Explore modern UI design techniques.
+- Practice website structure and styling.
+- Gain experience deploying a web project.
+
+---
 
 ## 🚀 Future Improvements
 
-- Enhance responsive design.
-- Add more interactive website features.
+- Enhance mobile responsiveness.
+- Add more interactive features.
 - Improve ordering functionality.
-- Optimize performance and accessibility.
-- Introduce additional customer-focused features.
+- Optimize website performance.
+- Enhance accessibility and user experience.
 
 ---
 
@@ -150,16 +193,26 @@ npm run build
 
 CSE Undergraduate | Web Developer | Cybersecurity & Ethical Hacking Enthusiast
 
-🔗 **GitHub:** [ayesha-maymuna33](https://github.com/ayesha-maymuna33)
+🔗 **GitHub:**  
+https://github.com/ayesha-maymuna33
 
-🌐 **Live Project:** [Nocturne Coffee](https://nocturne-coffee-shop.netlify.app/)
+🌐 **Live Project:**  
+https://nocturne-coffee-shop.netlify.app/
+
+---
+
+## ⭐ Support
+
+If you like this project, consider giving the repository a ⭐ on GitHub.
+
+Your feedback and suggestions are always welcome!
 
 ---
 
 <p align="center">
-  ☕ Designed & Developed with Creativity and Passion.
+  ☕ Made with creativity, passion, and code.
 </p>
 
 <p align="center">
-  ⭐ If you like this project, consider giving it a star!
+  © 2026 Nocturne Coffee
 </p>
